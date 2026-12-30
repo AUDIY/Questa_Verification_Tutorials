@@ -2,7 +2,7 @@
 * altpll_ctrl.v
 *
 *   Author: AUDIY
-*   Date  : 2026/04/13
+*   Date  : 2026/12/30
 *
 *   Inputs
 *       clk      : Clock (ALTPLL slower input clock)
@@ -21,7 +21,7 @@
 *
 * License under CERN-OHL-P v2
 --------------------------------------------------------------------------------
-| Copyright AUDIY 2025 - 2026.                                                 |
+| Copyright AUDIY 2025 - 2027.                                                 |
 |                                                                              |
 | This source describes Open Hardware and is licensed under the CERN-OHL-P v2. |
 |                                                                              |
